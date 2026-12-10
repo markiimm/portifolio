@@ -2,6 +2,21 @@
    status: live (no ar) · private (interno) · wip (em desenvolvimento) */
 window.PROJECTS = [
   {
+    slug: 'pulsodev',
+    title: 'PulsoDev',
+    subtitle: 'o pulso da programação brasileira',
+    desc: 'Portal que reúne vagas, salários, vídeos dos criadores brasileiros, o que está em alta no TabNews, notícias e eventos num só lugar, e se atualiza sozinho. Uma API na Vercel coleta as fontes públicas, uma tarefa diária guarda o histórico de vagas no Supabase (Postgres) para mostrar tendências e salários, e toda segunda o Claude escreve o resumo da semana. Na capa, um mapa do Brasil em pontos acende nas cidades das vagas e dos devs ativos no GitHub.',
+    tags: ['JavaScript', 'Vercel Functions', 'Supabase', 'Claude API', 'Canvas'],
+    status: 'live', statusLabel: 'no ar',
+    url: 'https://pulsodev.vercel.app/', host: 'pulsodev.vercel.app',
+    thumb: 'assets/img/thumb-pulsodev.jpg',
+    gallery: [
+      { src: 'assets/img/gallery-pulsodev-1.jpg', caption: 'PulsoDev — capa com o mapa do Brasil' },
+      { src: 'assets/img/gallery-pulsodev-2.jpg', caption: 'PulsoDev — vagas recentes da comunidade' },
+      { src: 'assets/img/gallery-pulsodev-3.jpg', caption: 'PulsoDev — tendências e salários' }
+    ]
+  },
+  {
     slug: 'central-de-operacoes',
     title: 'Central de Operações',
     subtitle: 'dashboard de suporte N2',
