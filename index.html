@@ -60,12 +60,24 @@
   <section class="hero3d" aria-label="Apresentação">
     <canvas id="heroCanvas" aria-hidden="true"></canvas>
     <div class="hero-overlay wrap">
-      <p class="eyebrow-loc"><span class="ping-dot"></span>São Paulo, Brasil <span class="sep">/</span> 21 anos<span class="hide-sm"> <span class="sep">/</span> front-end júnior</span></p>
-      <h1 class="hero-title" data-split>Eu construo a tela. E entendo <em>a rede</em> por trás dela.</h1>
-      <p class="lede">Interfaces em <b>React e Tailwind</b>, feitas por alguém que configura <b>MikroTik, VLAN e VPN</b> todo dia. Eu sei o caminho que o dado percorre até chegar no seu clique.</p>
+      <div class="hello">
+        <img class="hello-avatar" src="assets/img/avatar.jpg" alt="Foto de Marcos Vinicius" width="56" height="56">
+        <div class="hello-txt">
+          <span class="hello-hi">Olá, eu sou</span>
+          <span class="hello-status"><span class="ping-dot"></span>disponível para vagas</span>
+        </div>
+      </div>
+      <h1 class="hero-name" data-split>Marcos <em>Vinicius.</em></h1>
+      <p class="hero-role">Desenvolvedor <b>front-end júnior</b> que entende a rede por trás da tela.</p>
+      <p class="lede">Crio interfaces em <b>React e Tailwind</b> e, no dia a dia, configuro <b>MikroTik, VLAN e VPN</b> como analista de suporte em redes. 21 anos, São Paulo.</p>
       <div class="cta-row">
-        <a href="projetos.html" class="btn btn-primary magnetic">Abrir o rack de projetos <span class="btn-arrow">→</span></a>
+        <a href="projetos.html" class="btn btn-primary magnetic">Ver meus projetos <span class="btn-arrow">→</span></a>
         <a href="curriculo-marcos-vinicius.pdf" class="btn btn-ghost" download>Baixar currículo</a>
+      </div>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/marcovinicius1/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/markiimm" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="mailto:mavsoares.oliveira@gmail.com">E-mail ↗</a>
       </div>
     </div>
     <div class="hero-hud" aria-hidden="true">
@@ -81,10 +93,37 @@
     <div class="stats-strip" data-reveal>
       <div class="stat"><span class="k">código</span><strong data-count="7">7</strong><span>anos escrevendo código, desde os servidores de jogo</span></div>
       <div class="stat"><span class="k">github</span><strong data-count="33">33</strong><span>repositórios públicos, estudos e projetos reais</span></div>
-      <div class="stat"><span class="k">vitrine</span><strong data-count="8">8</strong><span>projetos detalhados, 4 deles no ar</span></div>
+      <div class="stat"><span class="k">vitrine</span><strong data-count="9">9</strong><span>projetos detalhados, 5 deles no ar</span></div>
       <div class="stat"><span class="k">uptime</span><strong>24/7</strong><span>redes em produção que eu ajudo a manter</span></div>
     </div>
   </div>
+
+  <!-- APRESENTAÇÃO -->
+  <section class="wrap" id="apresentacao">
+    <div class="intro-grid">
+      <div class="holo intro-photo" data-tilt="12" data-reveal>
+        <img src="assets/img/avatar.jpg" alt="Foto de Marcos Vinicius" width="340" height="425" loading="lazy">
+        <div class="scan" aria-hidden="true"></div>
+        <span class="tag-id">MARCOS VINICIUS · SP</span>
+      </div>
+      <div class="intro-text" data-reveal>
+        <span class="sec-num">Apresentação</span>
+        <h2 class="display">Prazer, eu sou o Marcos.</h2>
+        <p>Programo desde 2019, quando comecei criando sistemas para servidores de jogos em <b>Lua e SQL</b>. Depois vieram os freelas de front-end, a graduação em Análise e Desenvolvimento de Sistemas e, hoje, o trabalho com <b>infraestrutura de redes</b>.</p>
+        <p>Essa mistura é o meu diferencial: quando construo uma interface, penso também em latência, em falha e no caminho que o dado percorre até a tela. Agora quero levar isso para um time de produto, como <b>desenvolvedor front-end júnior</b>.</p>
+        <dl class="facts">
+          <div><dt>Hoje</dt><dd>Analista de suporte técnico em redes e segurança eletrônica</dd></div>
+          <div><dt>Formação</dt><dd>Análise e Desenvolvimento de Sistemas, Cruzeiro do Sul</dd></div>
+          <div><dt>Procuro</dt><dd>Minha primeira vaga como front-end júnior</dd></div>
+          <div><dt>Stack</dt><dd>HTML, CSS, JavaScript, React, Tailwind, Git</dd></div>
+        </dl>
+        <div class="cta-row">
+          <a href="sobre.html" class="btn btn-ghost">Conhecer minha jornada <span class="btn-arrow">→</span></a>
+          <a href="contato.html" class="btn btn-ghost">Falar comigo</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- MANIFESTO -->
   <section class="manifesto wrap" aria-label="Manifesto">
@@ -110,7 +149,7 @@
       <a class="portal" href="projetos.html" data-tilt="7">
         <span class="p-ix">02 / PROJETOS</span>
         <div class="p-art" aria-hidden="true"><div class="art-rack"><i></i><i></i><i></i><i></i><i></i></div></div>
-        <h3>Oito projetos num rack 3D</h3>
+        <h3>Nove projetos num rack 3D</h3>
         <p>Cada servidor é um projeto. Puxe, gire e abra para ver contexto real, não só um link.</p>
         <span class="p-go">abrir o rack <span>→</span></span>
       </a>
@@ -132,6 +171,12 @@
       <p class="section-note">o resto está no rack</p>
     </div>
     <div class="feat-grid" data-reveal>
+      <a class="feat" href="projetos.html#pulsodev">
+        <div class="feat-img" style="background-image:url('assets/img/thumb-pulsodev.jpg'); background-position:left center"></div>
+        <span class="chip live"><i></i>novo · no ar</span>
+        <h3>PulsoDev</h3>
+        <p>O pulso da programação brasileira: vagas, salários, vídeos e comunidade num portal que se atualiza sozinho, com Supabase e resumo semanal escrito pelo Claude.</p>
+      </a>
       <a class="feat" href="projetos.html#central-de-operacoes">
         <div class="feat-img" style="background-image:url('assets/img/thumb-centraldeoperacao.jpg')"></div>
         <span class="chip live"><i></i>no ar</span>
@@ -143,12 +188,6 @@
         <span class="chip wip"><i></i>80% pronto</span>
         <h3>devHub</h3>
         <p>Next.js, TypeScript, Supabase e Stripe num hub pessoal para devs.</p>
-      </a>
-      <a class="feat" href="projetos.html#confirmo">
-        <div class="feat-img" style="background-image:url('assets/img/thumb-confirmo.jpg')"></div>
-        <span class="chip live"><i></i>no ar</span>
-        <h3>Confirmô</h3>
-        <p>RSVP pelo WhatsApp com painel em tempo real, em React e Tailwind.</p>
       </a>
     </div>
   </section>
