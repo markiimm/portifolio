@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projetos — Marcos Vinicius</title>
+<meta name="description" content="Oito projetos de Marcos Vinicius num rack de servidores 3D: dashboards, SaaS, ferramentas e sites institucionais.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2306080d'/%3E%3Cpath d='M12 9 L6 16 L12 23' stroke='%2371D9F5' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M20 9 L26 16 L20 23' stroke='%234C8DFF' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cline x1='18.5' y1='7' x2='13.5' y2='25' stroke='%23EDF1F7' stroke-width='2.1' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#06080d">
+<meta property="og:title" content="Projetos — Marcos Vinicius">
+<meta property="og:image" content="https://my-new-portifolio-rosy.vercel.app/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;450;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script type="importmap">{ "imports": { "three": "./assets/vendor/three.module.min.js" } }</script>
+<link rel="modulepreload" href="assets/vendor/three.module.min.js">
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header>
+  <div class="topbar">
+    <a href="index.html" class="brand"><span class="dot"></span>Marcos Vinicius</a>
+    <nav class="main-nav" aria-label="Principal">
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="projetos.html" aria-current="page">Projetos</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+    <div class="nav-right">
+      <span class="status-pill"><i></i>disponível</span>
+      <button class="term-btn" type="button" data-terminal aria-label="Abrir terminal">&gt;_ <kbd>Ctrl K</kbd></button>
+      <a href="contato.html" class="btn-nav">Vamos conversar</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-nav-close" id="menuClose" aria-label="Fechar menu">✕</button>
+  <a href="index.html"><small>00</small>Início</a>
+  <a href="sobre.html"><small>01</small>Sobre</a>
+  <a href="projetos.html"><small>02</small>Projetos</a>
+  <a href="contato.html"><small>03</small>Contato</a>
+  <span class="status-pill"><i></i>disponível</span>
+</div>
+
+<main id="conteudo" class="wrap">
+
+  <section class="page-hero compact">
+    <span class="sec-num">02 / Projetos</span>
+    <h1 class="page-title" data-split>Oito projetos, <em>um rack só</em></h1>
+    <p class="page-lede">Cada servidor é um projeto, com contexto real e não só um link de repositório. <span class="mouse-only">Passe o mouse para puxar, clique para abrir, arraste para girar. No teclado, use ↑ e ↓.</span><span class="touch-only">Toque num servidor para abrir, arraste para girar.</span></p>
+  </section>
+
+  <div class="rack-stage" data-reveal>
+    <div>
+      <div class="rack-view" id="rackView">
+        <span class="rack-label"><span class="ping-dot"></span>rack-01 · são paulo</span>
+        <canvas aria-hidden="true"></canvas>
+        <span class="rack-hint"><span class="mouse-only">passe o mouse · clique · arraste</span><span class="touch-only">toque · arraste</span></span>
+      </div>
+      <div class="unit-list" id="unitList" aria-label="Escolher projeto"></div>
+    </div>
+
+    <article class="proj-detail" id="projDetail" aria-live="polite">
+      <button class="pd-shot" id="pdShot" type="button" aria-label="Ampliar screenshots">
+        <img id="pdImg" src="" alt="">
+        <span class="pd-host" id="pdHost"></span>
+        <span class="pd-count" id="pdCount"></span>
+      </button>
+      <div class="pd-body">
+        <div class="pd-meta"><span class="pd-unit" id="pdUnit"></span><span class="chip" id="pdChip"></span></div>
+        <h2 id="pdTitle"></h2>
+        <p class="pd-sub" id="pdSub"></p>
+        <p class="pd-desc" id="pdDesc"></p>
+        <div class="pd-tags" id="pdTags"></div>
+        <div class="pd-actions" id="pdActions"></div>
+      </div>
+    </article>
+  </div>
+
+  <!-- GITHUB -->
+  <section id="github">
+    <div class="section-head" data-reveal>
+      <span class="sec-num">Direto do repositório</span>
+      <h2 class="display">O que estou mexendo agora</h2>
+      <p class="section-note">puxado ao vivo da API do GitHub, sem enfeitar nada</p>
+    </div>
+    <div class="gh-grid" data-reveal>
+      <div class="gh-panel">
+        <div class="gh-panel-top"><div class="gh-dots"><span></span><span></span><span></span></div><span class="gh-panel-name">repos --sort=updated</span></div>
+        <div class="gh-panel-body" id="ghRepos"><p class="gh-loading">carregando repositórios…</p></div>
+      </div>
+      <div class="gh-panel">
+        <div class="gh-panel-top"><div class="gh-dots"><span></span><span></span><span></span></div><span class="gh-panel-name">git log --activity</span></div>
+        <div class="gh-panel-body" id="ghActivity"><p class="gh-loading">carregando atividade…</p></div>
+      </div>
+    </div>
+    <div class="gh-more"><a href="https://github.com/markiimm?tab=repositories" target="_blank" rel="noopener">33 repositórios no GitHub, incluindo estudos e refatorações →</a></div>
+  </section>
+
+  <a class="next-page" href="contato.html">
+    <div><small>próxima porta · 03</small><strong>Abrir uma conexão</strong></div>
+    <span class="arrow" aria-hidden="true">→</span>
+  </a>
+</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshots do projeto">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" id="lbClose" type="button" aria-label="Fechar">✕</button>
+    <button class="lightbox-nav lightbox-prev" id="lbPrev" type="button" aria-label="Imagem anterior">‹</button>
+    <img id="lbImage" src="" alt="">
+    <button class="lightbox-nav lightbox-next" id="lbNext" type="button" aria-label="Próxima imagem">›</button>
+    <p class="lightbox-caption" id="lbCaption"></p>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Marcos Vinicius</p>
+        <p class="footer-note">São Paulo, Brasil · HTML, CSS, JS e Three.js</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:mavsoares.oliveira@gmail.com">e-mail</a>
+        <a href="https://www.linkedin.com/in/marcovinicius1/" target="_blank" rel="noopener">linkedin</a>
+        <a href="https://github.com/markiimm" target="_blank" rel="noopener">github</a>
+        <a href="https://wa.me/5511939547919" target="_blank" rel="noopener">whatsapp</a>
+      </div>
+    </div>
+    <p class="footer-hint">dica: aperte <kbd>`</kbd> ou <kbd>Ctrl</kbd>+<kbd>K</kbd> em qualquer página.</p>
+  </div>
+</footer>
+
+<script src="assets/js/projects.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+<script type="module">
+  import { mountRack } from './assets/js/rack.js';
+  mountRack(document.getElementById('rackView'), window.PROJECTS);
+</script>
+</body>
+</html>
